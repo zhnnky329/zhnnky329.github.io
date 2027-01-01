@@ -194,7 +194,7 @@ a, button { transition: background-color .18s, color .18s, transform .24s var(--
 .ridge {
   position: absolute;
   inset: 0;
-  background: url("../../images/optimized/ridge.webp") center / 100% 100% no-repeat;
+  background: url("../../images/ridge-2880.webp") center / 100% 100% no-repeat;
   filter: var(--ridge-filter);
   opacity: .56;
   mask-image: linear-gradient(to right, transparent, black 11% 89%, transparent);
@@ -290,7 +290,7 @@ body:has(.portrait-view[open]) { overflow: hidden; }
   .about-content { font-size: 1rem; }
   .education-list { grid-template-columns: 1fr; gap: 1.6rem; }
   .contact-links { gap: .2rem; }
-  .ridge { background-image: url("../../images/optimized/ridge-small.webp"); }
+  .ridge { background-image: url("../../images/ridge-1440.webp"); }
   .landscape { height: clamp(6.75rem, 25vw, 8.5rem); }
 }
 @media (max-width: 39.99rem) {

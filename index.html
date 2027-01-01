@@ -20,7 +20,7 @@
     />
     <meta
       property="og:image"
-      content="https://zhnnky329.github.io/images/avatar.png"
+      content="https://zhnnky329.github.io/images/avatar-share.png"
     />
     <meta property="og:locale" content="zh_CN" />
 
@@ -32,20 +32,20 @@
     />
     <meta
       name="twitter:image"
-      content="https://zhnnky329.github.io/images/avatar.png"
+      content="https://zhnnky329.github.io/images/avatar-share.png"
     />
 
     <link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="icon" href="images/optimized/monogram.png" type="image/png" />
-    <link rel="shortcut icon" href="images/optimized/monogram.png" type="image/png" />
-    <link rel="apple-touch-icon" href="images/optimized/monogram.png" />
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="images/favicon.png" />
     <script>
       try {
         const theme = localStorage.getItem('homepage-theme');
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
       } catch (_) {}
     </script>
-    <link rel="stylesheet" href="assets/css/style.css?v=20270101-3" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20270101-4" />
   </head>
   <body id="top">
     <div class="scroll-sentinel scroll-sentinel-start" aria-hidden="true"></div>
@@ -106,8 +106,8 @@
 
         <aside class="sidebar">
           <div class="profile-card">
-            <a class="profile-photo-wrap" href="images/optimized/avatar.webp" aria-label="View full portrait">
-              <img src="images/optimized/avatar.webp" srcset="images/optimized/avatar-160.webp 160w, images/optimized/avatar-320.webp 320w, images/optimized/avatar.webp 480w" sizes="(max-width: 639px) 35vw, (max-width: 799px) 27vw, 224px" alt="Zhijun Zhang" class="avatar" width="480" height="720" fetchpriority="high" />
+            <a class="profile-photo-wrap" href="images/avatar.webp" aria-label="View full avatar">
+              <img src="images/avatar.webp" srcset="images/avatar-160.webp 160w, images/avatar-320.webp 320w, images/avatar.webp 1254w" sizes="(max-width: 639px) 35vw, (max-width: 799px) 27vw, 224px" alt="Cat wearing a blue shark hood" class="avatar" width="1254" height="1254" fetchpriority="high" />
             </a>
             <div class="contact-links">
               <a
@@ -177,7 +177,7 @@
         <div class="education-list">
           <div class="education-item">
             <img
-              src="images/optimized/xdu-logo.webp"
+              src="images/logo-xdu.webp"
               alt="XDU Logo"
               class="education-logo"
               width="128" height="128" decoding="async"
@@ -198,7 +198,7 @@
 
           <div class="education-item">
             <img
-              src="images/optimized/hsas-logo.webp"
+              src="images/logo-hsas.webp"
               alt="HSAS Logo"
               class="education-logo"
               width="128" height="127" decoding="async"
@@ -227,7 +227,7 @@
           <div class="experience-item">
             <div class="experience-badge" aria-hidden="true">
               <img
-                src="images/optimized/IRobot.webp"
+                src="images/logo-irobot.webp"
                 alt=""
                 class="experience-logo"
                 width="128" height="128" loading="lazy" decoding="async"
@@ -262,11 +262,11 @@
           <article class="project-item">
             <div class="project-demo">
               <img
-                src="images/optimized/sentry-960.webp"
-                srcset="images/optimized/sentry-480.webp 480w, images/optimized/sentry-720.webp 720w, images/optimized/sentry-960.webp 960w"
+                src="images/sentry-960.webp"
+                srcset="images/sentry-480.webp 480w, images/sentry-720.webp 720w, images/sentry-960.webp 960w"
                 sizes="auto, (max-width: 639px) calc(100vw - 40px), 252px"
-                width="960" height="538" loading="lazy" decoding="async"
-                alt="XDU IRobot RoboMaster sentry robot"
+                width="960" height="540" loading="lazy" decoding="async"
+                alt="XDU IRobot RoboMaster sentry robot with a blue navigation path and point cloud"
               />
             </div>
 
@@ -295,8 +295,8 @@
           <article class="project-item">
             <div class="project-demo">
               <img
-                src="images/optimized/mathmodeling-cover-v1-960.webp"
-                srcset="images/optimized/mathmodeling-cover-v1-480.webp 480w, images/optimized/mathmodeling-cover-v1-720.webp 720w, images/optimized/mathmodeling-cover-v1-960.webp 960w"
+                src="images/math-modeling-960.webp"
+                srcset="images/math-modeling-480.webp 480w, images/math-modeling-720.webp 720w, images/math-modeling-960.webp 960w"
                 sizes="auto, (max-width: 639px) calc(100vw - 40px), 252px"
                 width="960" height="540" loading="lazy" decoding="async"
                 alt="MathModeling-skills cover illustration with data points and a fitted curve"
@@ -327,7 +327,7 @@
       </section>
 
       <section class="section" tabindex="-1" id="reading-notes">
-        <h2 class="section-title">Reading Notes</h2>
+        <h2 class="section-title">Learning Notes</h2>
 
         <div class="reading-notes-intro">
           <p>
@@ -383,9 +383,9 @@
       </footer>
     </main>
 
-    <dialog class="portrait-view" aria-label="Portrait of Zhijun Zhang">
+    <dialog class="portrait-view" aria-label="Full-size avatar">
       <form method="dialog">
-        <img src="images/optimized/avatar.webp" alt="Zhijun Zhang" width="480" height="720" loading="lazy" />
+        <img src="images/avatar.webp" alt="Cat wearing a blue shark hood" width="1254" height="1254" loading="lazy" />
         <button type="submit" aria-label="Close" autofocus>
           <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <path d="m5 5 10 10M15 5 5 15"/>
