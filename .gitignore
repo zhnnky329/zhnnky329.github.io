@@ -4,3 +4,5 @@ CLAUDE.md
 # Local AI assistant working directories
 .claude/
 .codex/
+.agents/
+AGENTS.md
