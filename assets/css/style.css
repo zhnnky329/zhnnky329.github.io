@@ -145,34 +145,32 @@ a, button { transition: background-color .18s, color .18s, transform .24s var(--
 #about {
   position: relative;
   display: grid;
-  grid-template-columns: 26.67% minmax(0,1fr);
-  grid-template-rows: auto 1fr;
-  grid-template-areas: "photo name" "photo bio";
+  grid-template-columns: 14rem minmax(0,1fr);
   column-gap: 6.33%;
-  row-gap: 1.1rem;
 }
-.identity { grid-area: name; align-self: end; }
-.name-row { display: flex; flex-wrap: wrap; align-items: baseline; }
-.name { color: var(--ink); font-size: clamp(2.35rem,5vw,2.75rem); font-weight: 490; line-height: 1.15; letter-spacing: -.04em; margin-right: 1rem; }
-.chinese-name { font-size: 1.235rem; color: var(--text); font-weight: 460; letter-spacing: .045em; }
-.copy-name { position: relative; top: .1rem; display: inline-grid; place-items: center; width: 2rem; height: 2rem; color: var(--muted); border-radius: 50%; }
+.profile-card { align-self: start; text-align: center; }
+.identity { margin-top: .95rem; }
+.name-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; column-gap: .55rem; }
+.name { color: var(--ink); font-size: 1.45rem; font-weight: 510; line-height: 1.2; letter-spacing: -.035em; }
+.name-translation { display: inline-flex; align-items: center; }
+.chinese-name { font-size: .97rem; color: var(--text); font-weight: 460; letter-spacing: .04em; }
+.copy-name { display: inline-grid; place-items: center; width: 1.75rem; height: 2rem; color: var(--muted); border-radius: 50%; }
 .copy-name:hover { color: var(--ink); background: var(--soft); }
 .copy-name:not(.copied) .check, .copy-name.copied .copy { display: none; }
 .copy-name.copied { color: var(--ink); }
-.sidebar { grid-area: photo; align-self: start; text-align: center; }
 .profile-photo-wrap { display: block; aspect-ratio: 1; overflow: hidden; cursor: zoom-in; border-radius: 1.05rem; }
 .avatar { width: 100%; height: 100%; object-fit: cover; object-position: 50% 52%; }
-.contact-links { display: flex; justify-content: center; align-items: center; gap: .55rem; margin-top: .5rem; }
+.contact-links { display: flex; justify-content: center; align-items: center; gap: .55rem; margin-top: .25rem; }
 .contact-links a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; border-radius: .65rem; color: var(--text); }
 .contact-links a:hover { color: var(--accent); background: var(--soft); }
 .contact-wordmark { white-space: nowrap; font-size: .825rem; font-weight: 550; }
 .contact-links svg { width: 1.18rem; height: 1.18rem; }
 .profile-meta, .profile-location { display: flex; align-items: center; }
-.profile-meta { flex-wrap: wrap; gap: 1.08rem; margin-top: .55rem; color: var(--muted); font-size: .955rem; }
+.profile-meta { flex-wrap: wrap; justify-content: center; gap: .15rem .85rem; margin-top: .2rem; color: var(--muted); font-size: .89rem; }
 .profile-location { gap: .3rem; }
 .nickname::before { content: "@"; }
-.profile-bio { grid-area: bio; }
-.about-content { font-size: 1.125rem; line-height: 1.57; text-wrap: pretty; }
+.profile-bio { display: grid; grid-template-rows: 1fr auto 2fr; }
+.about-content { grid-row: 2; font-size: 1.125rem; line-height: 1.57; text-wrap: pretty; }
 .about-content p + p { margin-top: .86rem; }
 .about-content a, .project-desc a, .project-links a, .education-org a {
   color: var(--accent);
@@ -276,17 +274,14 @@ body:has(.portrait-view[open]) { overflow: hidden; }
   .about-content { font-size: 1.065rem; }
   .education-list { gap: 1.15rem; }
   .education-item, .experience-item { gap: .82rem; }
-  .name { margin-right: .65rem; }
-  .chinese-name { font-size: 1.06rem; }
+  .name { font-size: 1.35rem; }
   .project-item { column-gap: 1.25rem; }
-  #about { column-gap: 5%; row-gap: .75rem; }
+  #about { grid-template-columns: 13.25rem minmax(0,1fr); column-gap: 5%; }
 }
 @media (max-width: 45rem) {
   .top-nav-inner { gap: .5rem; }
   .top-nav-links { gap: 1.05rem; }
   .top-nav-link { font-size: .875rem; }
-  .name { font-size: 2.25rem; }
-  .profile-meta { font-size: .895rem; }
   .about-content { font-size: 1rem; }
   .education-list { grid-template-columns: 1fr; gap: 1.6rem; }
   .contact-links { gap: .2rem; }
@@ -302,26 +297,15 @@ body:has(.portrait-view[open]) { overflow: hidden; }
   .theme-toggle { width: 2.35rem; height: 2.5rem; }
   .theme-toggle svg { width: 1.06rem; }
   .main-content { padding-top: 1.45rem; }
-  #about {
-    grid-template-areas: "photo name" "photo social" "bio bio";
-    grid-template-columns: clamp(6.8rem,34vw,10rem) minmax(0,1fr);
-    grid-template-rows: 1fr auto auto;
-    column-gap: 5.5%;
-    row-gap: 0;
-  }
-  .identity { align-self: end; }
-  .name-row { align-items: center; }
-  .name { width: 100%; font-size: clamp(1.52rem,7.45vw,2.35rem); margin: 0 0 .06rem; }
-  .chinese-name { font-size: 1rem; }
-  .copy-name { top: 0; }
-  .sidebar, .profile-card { display: contents; }
-  .profile-photo-wrap { grid-area: photo; align-self: center; border-radius: .95rem; }
-  .contact-links { grid-area: social; justify-content: start; margin: .18rem 0 0 -.72rem; }
+  #about { grid-template-columns: minmax(0,1fr); row-gap: 1.15rem; }
+  .profile-photo-wrap { width: min(35vw,10rem); margin-inline: auto; border-radius: .95rem; }
+  .identity { margin-top: .8rem; }
+  .name { font-size: 1.7rem; }
+  .chinese-name { font-size: 1.05rem; }
+  .copy-name { width: 2rem; }
   .contact-links a { min-width: 2.55rem; min-height: 2.5rem; }
   .contact-wordmark { font-size: .76rem; }
   .contact-links svg { width: 1.06rem; height: 1.06rem; }
-  .profile-meta { gap: .83rem; margin-top: .06rem; font-size: .865rem; }
-  .profile-bio { margin-top: 1.42rem; }
   .about-content { font-size: 1.045rem; line-height: 1.6; }
   .landscape { margin-block: 1.15rem 1.4rem; }
   .profile-motto { top: 33%; font-size: 1.015rem; }
@@ -338,9 +322,7 @@ body:has(.portrait-view[open]) { overflow: hidden; }
   .top-nav-inner { width: calc(100% - 1.2rem); gap: .25rem; }
   .top-nav-links { gap: 2.35vw; }
   .theme-toggle { width: 2.1rem; }
-  .profile-meta { font-size: .79rem; gap: .6rem; }
   .profile-motto { font-size: .95rem; }
-  .name { font-size: 1.46rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
